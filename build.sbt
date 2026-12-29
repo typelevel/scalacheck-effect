@@ -31,6 +31,6 @@ lazy val munit = crossProject(JSPlatform, JVMPlatform, NativePlatform)
   .settings(
     libraryDependencies ++= List(
       "org.scalameta" %%% "munit-scalacheck" % "1.3.1",
-      "org.typelevel" %%% "cats-effect" % "3.7.1" % Test
+      "org.typelevel" %%% "cats-effect" % "3.7.2" % Test
     )
   )
